@@ -13,11 +13,12 @@
 |     ⊛     |  Unique to ReVimA  |  Unique Editor Feature |
 |     ?     |  N\A               |  Unsure of Feature     |
 
-| Feature Type    | ReVim | Vim | NeoVim | Emacs | VsCode |
-|-----------------|-------|-----|--------|-------|--------|
-| Status Bar      |   ⊘   |  ⊘  |    ⬤   |   ⬤   |    ⬤   |
-| Autocomplete    |   ⊛   |  ⊘  |    ⊘   |   ⊘   |    ⬤   |
-| Highlighting    |   ⊘   |  ⬤  |    ⬤   |   ⬤   |    ⬤   |
-| File Operations |   ⊘   |  ⬤  |    ⬤   |   ⬤   |    ⬤   |
-| Modes           |   ◔   |  ⬤  |    ⬤   |   ?   |    ⊘   |
-
+| Feature Type    | ReVim | Vim | NeoVim | Nano | Emacs | VsCode |
+|-----------------|-------|-----|--------|------|-------|--------|
+| Status Bar      |   ⊘   |  ⊘  |    ⬤   |   ⬤  |   ⬤   |    ⬤   |
+| Autocomplete    |   ⊛   |  ⊘  |    ⊘   |   ⊘  |   ⊘   |    ⬤   |
+| Highlighting    |   ⊘   |  ⬤  |    ⬤   |   ⬤  |   ⬤   |    ⬤   |
+| File Operations |   ⊘   |  ⬤  |    ⬤   |   ⬤  |   ⬤   |    ⬤   |
+| Modes           |   ◔   |  ⬤  |    ⬤   |   ⊘  |   ?   |    ⊘   |
+| Plugins         |   ⊘   |  ⬤  |    ⬤   |   ⬤  |   ⬤   |    ⬤   |
+| Scripting Lang  |   ⊘   |  ⬤  |    ⬤   |   ⊘  |   ⬤   |    ⊘   |
